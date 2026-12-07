@@ -1,5 +1,3 @@
-import { places } from "../data/places.mjs";
-
 const VISIT_KEY = "lekki_discover_last_visit";
 const MS_PER_DAY = 86400000;
 
@@ -11,8 +9,7 @@ function showVisitMessage() {
   const previousVisit = localStorage.getItem(VISIT_KEY);
 
   if (!previousVisit) {
-    banner.textContent =
-      "Welcome! Let us know if you have any questions.";
+    banner.textContent = "Welcome! Let us know if you have any questions.";
   } else {
     const elapsed = now - Number(previousVisit);
 
@@ -21,7 +18,6 @@ function showVisitMessage() {
     } else {
       const days = Math.floor(elapsed / MS_PER_DAY);
       const dayWord = days === 1 ? "day" : "days";
-
       banner.textContent = `You last visited ${days} ${dayWord} ago.`;
     }
   }
@@ -48,19 +44,25 @@ async function buildDiscoverCards() {
   if (!grid) return;
 
   try {
-    const spots = places;
+    const response = await fetch("data/discover.json");
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const spots = await response.json();
 
     grid.innerHTML = spots
       .map((spot, index) => {
+        const heading = spot.name || spot.title;
         const lazyAttr = index >= 2 ? ' loading="lazy"' : "";
 
         return `
           <article class="discover-card">
-            <h2>${spot.title}</h2>
+            <h2>${heading}</h2>
             <figure>
               <img
                 src="${spot.image}"
-                alt="${spot.alt || spot.title}"
+                alt="${spot.alt || heading}"
                 width="300"
                 height="200"${lazyAttr}
               >
@@ -82,10 +84,9 @@ async function buildDiscoverCards() {
     grid.querySelectorAll(".learn-more-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const spot = spots[Number(btn.dataset.index)];
-
         if (!spot || !modal) return;
 
-        modalTitle.textContent = spot.title;
+        modalTitle.textContent = spot.name || spot.title;
         modalAddress.textContent = spot.address;
         modalDesc.textContent = spot.description;
         modal.showModal();

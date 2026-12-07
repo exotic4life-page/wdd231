@@ -3,48 +3,48 @@
     "name": "Lekki Conservation Centre",
     "address": "Km 19 Lekki-Epe Expressway, Lekki Peninsula II, Lagos",
     "description": "A 78-hectare coastal nature reserve famous for Africa's longest canopy walkway, elevated boardwalks, and wetland wildlife.",
-    "image": "images/discover-lekki-park.webp"
+    "image": "images/lekki-conservation-centre.webp"
   },
   {
-    "name": "Lekki Free Trade Zone",
-    "address": "Ibeju-Lekki Coastal Corridor, Lagos",
-    "description": "A major industrial, manufacturing, and logistics hub accelerating commercial investment along the Lekki-Epe axis.",
-    "image": "images/discover-free-zone.webp"
+    "name": "Lagos Business School",
+    "address": "Km 22 Lekki-Epe Expressway, Ajah, Lagos",
+    "description": "A premier executive and management education institution supporting leadership training, enterprise research, and business growth.",
+    "image": "images/lagos-business-school.webp"
   },
   {
     "name": "Nike Art Gallery",
     "address": "2 Elegushi Road, 3rd Roundabout, Lekki Phase I, Lagos",
     "description": "A four-story cultural landmark showcasing thousands of Nigerian paintings, textiles, sculptures, and traditional beadwork.",
-    "image": "images/discover-nike-gallery.webp"
+    "image": "images/nike-art-gallery.webp"
   },
   {
     "name": "Lekki Arts & Crafts Market",
     "address": "Oba Elegushi International Market Road, Lekki, Lagos",
     "description": "An open-air artisan market offering handcrafted woodwork, leather goods, woven fabrics, and bronze sculptures.",
-    "image": "images/discover-crafts-market.webp"
+    "image": "images/lekki-arts-and-crafts-market.webp"
   },
   {
-    "name": "Eleko Beach & Coastal Resort",
-    "address": "Eleko Beach Road, off Lekki-Epe Expressway, Ibeju-Lekki",
-    "description": "A serene Atlantic shoreline known for private beach huts, local seafood vendors, and weekend community retreats.",
-    "image": "images/discover-eleko-beach.webp"
+    "name": "Elegushi Royal Beach",
+    "address": "Elegushi Beach Road, Lekki Phase I, Lagos",
+    "description": "A lively Atlantic shoreline destination featuring beachfront lounges, local dining, and weekend community gatherings.",
+    "image": "images/elegushi-beach.webp"
   },
   {
     "name": "Lekki-Ikoyi Link Bridge",
     "address": "Admiralty Way, Lekki Phase I, Lagos",
-    "description": "Lagos's iconic cable-stayed bridge connecting Lekki Phase I with Ikoyi and serving as a scenic morning jogging route.",
-    "image": "images/discover-link-bridge.webp"
+    "description": "Lagos's iconic cable-stayed bridge connecting Lekki Phase I with Ikoyi and serving as a scenic coastal transit landmark.",
+    "image": "images/lekki-ikoyi-link-bridge.webp"
   },
   {
-    "name": "Omu Resort & Conservation Park",
-    "address": "1 Asiwaju Bola Tinubu Way, Bogije, Ibeju-Lekki, Lagos",
-    "description": "An educational and recreational destination featuring botanical gardens, wildlife enclosures, and heritage exhibits.",
-    "image": "images/discover-omu-resort.webp"
+    "name": "Lekki Leisure Lake",
+    "address": "13/14 Admiralty Way, Lekki Phase I, Lagos",
+    "description": "A waterfront recreation spot offering jet skis, boat rides, outdoor dining, and family relaxation along the lagoon.",
+    "image": "images/lekki-leisure.webp"
   },
   {
-    "name": "Upbeat Recreation Centre",
-    "address": "11 Admiralty Road, Lekki Phase I, Lagos",
-    "description": "West Africa's first trampoline and active recreation hub hosting youth sports clinics and corporate team events.",
-    "image": "images/discover-upbeat-centre.webp"
+    "name": "Filmhouse IMAX — The Circle Mall",
+    "address": "Km 12 Lekki-Epe Expressway, Osapa, Lekki, Lagos",
+    "description": "A modern retail and entertainment hub housing cinema screens, dining options, and everyday commercial services.",
+    "image": "images/filmhouse-imax-circle-mall.webp"
   }
 ]
