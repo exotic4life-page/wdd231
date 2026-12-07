@@ -1,0 +1,255 @@
+.visit-banner {
+  background-color: #0f172a;
+  color: #fff;
+  border-left: 5px solid #047857;
+  padding: 0.95rem 1.2rem;
+  border-radius: 6px;
+  margin: 1.25rem auto;
+  max-width: 1200px;
+  font-weight: 600;
+}
+
+.discover-intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto 1.75rem;
+  padding: 0 1rem;
+}
+
+.intro-card {
+  background-color: #fff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #047857;
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+}
+
+.intro-card h3 {
+  margin-top: 0;
+  color: #0f172a;
+}
+
+.section-heading {
+  max-width: 1200px;
+  margin: 0 auto 1rem;
+  padding: 0 1rem;
+  color: #0f172a;
+}
+
+/* Small screens: one card per row, with named areas. */
+.discover-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "spot1"
+    "spot2"
+    "spot3"
+    "spot4"
+    "spot5"
+    "spot6"
+    "spot7"
+    "spot8";
+  gap: 1.25rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+}
+
+.discover-card:nth-child(1) {
+  grid-area: spot1;
+}
+
+.discover-card:nth-child(2) {
+  grid-area: spot2;
+}
+
+.discover-card:nth-child(3) {
+  grid-area: spot3;
+}
+
+.discover-card:nth-child(4) {
+  grid-area: spot4;
+}
+
+.discover-card:nth-child(5) {
+  grid-area: spot5;
+}
+
+.discover-card:nth-child(6) {
+  grid-area: spot6;
+}
+
+.discover-card:nth-child(7) {
+  grid-area: spot7;
+}
+
+.discover-card:nth-child(8) {
+  grid-area: spot8;
+}
+
+.discover-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+  padding: 1rem;
+  background-color: #fff;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.discover-card h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 1.2rem;
+}
+
+.discover-card figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.discover-card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.discover-card address {
+  color: #047857;
+  font-size: 0.92rem;
+  font-style: normal;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.discover-card p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.learn-more-btn {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 0.55rem 1rem;
+  color: #fff;
+  background-color: #0f172a;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.learn-more-btn:hover,
+.learn-more-btn:focus-visible {
+  background-color: #047857;
+}
+
+.learn-more-btn:focus-visible,
+.modal-header button:focus-visible {
+  outline: 3px solid #047857;
+  outline-offset: 3px;
+}
+
+/* Medium screens: two cards span the full row, creating a different layout. */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "spot1 spot2"
+      "spot1 spot3"
+      "spot4 spot4"
+      "spot5 spot6"
+      "spot7 spot8";
+    grid-auto-rows: minmax(15rem, auto);
+  }
+}
+
+/* Large screens: asymmetric layout with cards spanning different areas. */
+@media (min-width: 1025px) {
+  .discover-intro {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .discover-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "spot1 spot1 spot2 spot3"
+      "spot1 spot1 spot4 spot4"
+      "spot5 spot6 spot4 spot4"
+      "spot7 spot7 spot8 spot8";
+    grid-auto-rows: minmax(15rem, auto);
+  }
+}
+
+/* Image hover effect for pointer devices on non-mobile screens only. */
+@media (min-width: 641px) and (hover: hover) {
+  .discover-card img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+  }
+
+  .discover-card figure:hover img {
+    transform: scale(1.05);
+    filter: contrast(1.08) brightness(1.03);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .discover-card img {
+    transition: none;
+  }
+}
+
+/* Modal dialog */
+.discover-modal {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 500px;
+  padding: 1.25rem;
+  color: #1e293b;
+  background-color: #fff;
+  border: 2px solid #0f172a;
+  border-radius: 8px;
+}
+
+.discover-modal::backdrop {
+  background-color: rgb(15 23 42 / 70%);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.modal-address {
+  color: #047857;
+  font-weight: 600;
+}
+
+.modal-header button {
+  padding: 0.4rem 0.75rem;
+  color: #fff;
+  background-color: #0f172a;
+  border: 0;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}

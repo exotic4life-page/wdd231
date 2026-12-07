@@ -4,10 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lekki Chamber of Commerce - Discover</title>
-    <meta name="description" content="Discover Lekki history, demographics, community events, and scenic locations.">
+    <meta name="description" content="Discover Lekki history, demographics, landmarks, business hubs, and scenic coastal locations.">
     <meta name="author" content="Agbo Chidiebere">
+    <meta property="og:title" content="Lekki Chamber of Commerce - Discover">
+    <meta property="og:description" content="Explore eight notable landmarks, business hubs, and cultural destinations across Lekki, Lagos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://exotic4life-page.github.io/wdd231/chamber/discover.html">
+    <meta property="og:image" content="https://exotic4life-page.github.io/wdd231/chamber/images/discover-lekki-park.webp">
+    <link rel="icon" href="images/favicon.ico">
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/discover.css">
     <script src="scripts/script.js" defer></script>
+    <script type="module" src="scripts/discover.mjs"></script>
 </head>
 <body>
     <header>
@@ -15,10 +23,10 @@
             <h1>Lekki Chamber of Commerce</h1>
         </div>
         <button id="menu-toggle" aria-label="Toggle Navigation">&#9776;</button>
-        <nav id="primary-nav">
+        <nav id="primary-nav" aria-label="Primary Navigation">
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="discover.html" class="active">Discover</a></li>
+                <li><a href="discover.html" class="active" aria-current="page">Discover</a></li>
                 <li><a href="directory.html">Directory</a></li>
                 <li><a href="join.html">Join</a></li>
             </ul>
@@ -28,20 +36,36 @@
     <main>
         <section class="hero">
             <h2>Discover Lekki</h2>
-            <p>Explore our rich history, vibrant culture, and community growth.</p>
+            <p>Explore our rich history, vibrant culture, and commercial growth across the Lekki peninsula.</p>
         </section>
 
-        <section class="content-grid">
-            <div class="card">
+        <aside id="visit-message" class="visit-banner" aria-live="polite"></aside>
+
+        <section class="discover-intro" aria-label="Lekki Overview">
+            <div class="intro-card">
                 <h3>Local History &amp; Demographics</h3>
-                <p>Lekki is a rapidly growing city and peninsula in Lagos State, known for its commercial expansion, modern real estate developments, and beautiful coastal views.</p>
+                <p>Lekki is a rapidly growing peninsula in Lagos State, recognized for commercial expansion, free-trade infrastructure, modern residential estates, and coastal tourism.</p>
             </div>
-            <div class="card">
+            <div class="intro-card">
                 <h3>Upcoming Community Events</h3>
-                <p>Join us for the annual Lekki Business Summit, local trade expos, and cultural festivals throughout the year.</p>
+                <p>Connect with fellow business owners at the annual Lekki Business Summit, regional trade expos, and coastal cultural festivals throughout the year.</p>
             </div>
         </section>
+
+        <section aria-label="Lekki Points of Interest">
+            <h2 class="section-heading">Explore Eight Notable Places in Lekki</h2>
+            <div id="discover-grid" class="discover-grid"></div>
+        </section>
     </main>
+
+    <dialog id="discover-modal" class="discover-modal" aria-labelledby="modal-spot-title">
+        <div class="modal-header">
+            <h2 id="modal-spot-title">Location Details</h2>
+            <button type="button" id="close-discover-modal" aria-label="Close modal">Close</button>
+        </div>
+        <p id="modal-spot-address" class="modal-address"></p>
+        <p id="modal-spot-description"></p>
+    </dialog>
 
     <footer>
         <p>&copy; <span id="currentyear"></span> | Agbo Chidiebere | Lekki Chamber of Commerce</p>

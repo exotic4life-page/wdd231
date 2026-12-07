@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lagos Tech &amp; Builders Hub | Submission Received</title>
+    <meta name="description" content="Confirmation page displaying your submitted opportunity or connection request details.">
+    <meta name="author" content="Agbo Chidiebere">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    <script type="module">
+        import { initNavigation } from './scripts/ui.mjs';
+        initNavigation();
+
+        const params = new URLSearchParams(window.location.search);
+        const output = document.querySelector('[data-form-summary]');
+        if (output) {
+            const entries = [
+                { label: 'Name', value: params.get('name') || 'Not provided' },
+                { label: 'Email', value: params.get('email') || 'Not provided' },
+                { label: 'Category', value: params.get('category') || 'Not provided' },
+                { label: 'Lagos Area', value: params.get('neighborhood') || 'Not provided' },
+                { label: 'Details', value: params.get('details') || 'Not provided' }
+            ];
+
+            const list = document.createElement('ul');
+            list.className = 'opp-meta';
+
+            entries.forEach((entry) => {
+                const li = document.createElement('li');
+                const strong = document.createElement('strong');
+                strong.textContent = `${entry.label}: `;
+                li.append(strong, document.createTextNode(entry.value));
+                list.appendChild(li);
+            });
+
+            output.replaceChildren(list);
+        }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="images/favicon.svg" alt="" width="32" height="32" class="brand-icon">
+                <span>Lagos Tech &amp; Builders Hub</span>
+            </a>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+            <nav id="primary-nav" class="site-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="directory.html">Directory</a>
+                <a href="connect.html">Connect</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Submission Received</h1>
+        <p>Thank you for contributing to the Lagos Tech &amp; Builders Hub. Here is a summary of your entry:</p>
+        <section class="form-panel" data-form-summary></section>
+        <p class="action-row">
+            <a href="directory.html" class="btn">Back to Directory</a>
+            <a href="index.html" class="btn btn-outline">Return Home</a>
+        </p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Lagos Tech &amp; Builders Hub | Agbo Chidiebere</p>
+            <div class="footer-links">
+                <a href="attributions.html">Attributions</a>
+                <a href="https://www.loom.com/share/2fe668a303f34097b08c6742926d1d39stration</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

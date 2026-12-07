@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Generate Discover WebP Images</title>
+</head>
+<body>
+    <button id="download-all" type="button">Download All 8 WebP Images</button>
+    <script>
+        const spots = [
+            { file: 'discover-lekki-park.webp', bg: '#047857', title: 'Lekki Conservation Centre' },
+            { file: 'discover-free-zone.webp', bg: '#0F172A', title: 'Lekki Free Trade Zone' },
+            { file: 'discover-nike-gallery.webp', bg: '#1E3A8A', title: 'Nike Art Gallery' },
+            { file: 'discover-crafts-market.webp', bg: '#7C2D12', title: 'Lekki Arts & Crafts Market' },
+            { file: 'discover-eleko-beach.webp', bg: '#0369A1', title: 'Eleko Beach Resort' },
+            { file: 'discover-link-bridge.webp', bg: '#334155', title: 'Lekki-Ikoyi Link Bridge' },
+            { file: 'discover-omu-resort.webp', bg: '#166534', title: 'Omu Resort & Park' },
+            { file: 'discover-upbeat-centre.webp', bg: '#4338CA', title: 'Upbeat Recreation Centre' }
+        ];
+
+        document.getElementById('download-all').addEventListener('click', () => {
+            spots.forEach((spot, i) => {
+                const canvas = document.createElement('canvas');
+                canvas.width = 300;
+                canvas.height = 200;
+                const ctx = canvas.getContext('2d');
+
+                ctx.fillStyle = spot.bg;
+                ctx.fillRect(0, 0, 300, 200);
+
+                ctx.strokeStyle = '#FFFFFF';
+                ctx.lineWidth = 4;
+                ctx.strokeRect(12, 12, 276, 176);
+
+                ctx.fillStyle = '#FFFFFF';
+                ctx.font = 'bold 16px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(spot.title, 150, 105);
+
+                canvas.toBlob((blob) => {
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = spot.file;
+                    setTimeout(() => {
+                        a.click();
+                        URL.revokeObjectURL(url);
+                    }, i * 150);
+                }, 'image/webp', 0.85);
+            });
+        });
+    </script>
+</body>
+</html>

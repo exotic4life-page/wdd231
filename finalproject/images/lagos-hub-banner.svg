@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Illustration of Lagos Tech and Builders Hub community network across Yaba, Lekki, Ikeja, and Victoria Island">
+  <rect width="800" height="450" rx="16" fill="#0F172A" />
+  <circle cx="160" cy="140" r="95" fill="#047857" opacity="0.22" />
+  <circle cx="640" cy="310" r="120" fill="#047857" opacity="0.22" />
+  <g stroke="#047857" stroke-width="3" opacity="0.8">
+    <line x1="210" y1="160" x2="400" y2="120" />
+    <line x1="400" y1="120" x2="590" y2="180" />
+    <line x1="210" y1="160" x2="310" y2="300" />
+    <line x1="310" y1="300" x2="590" y2="180" />
+    <line x1="310" y1="300" x2="530" y2="330" />
+  </g>
+  <g fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="18" text-anchor="middle">
+    <rect x="135" y="135" width="150" height="48" rx="24" fill="#047857" />
+    <text x="210" y="165">Yaba</text>
+    <rect x="315" y="95" width="170" height="48" rx="24" fill="#1E293B" stroke="#047857" stroke-width="3" />
+    <text x="400" y="125">Victoria Island</text>
+    <rect x="515" y="155" width="150" height="48" rx="24" fill="#047857" />
+    <text x="590" y="185">Lekki</text>
+    <rect x="235" y="275" width="150" height="48" rx="24" fill="#1E293B" stroke="#047857" stroke-width="3" />
+    <text x="310" y="305">Ikeja</text>
+    <rect x="445" y="305" width="170" height="48" rx="24" fill="#047857" />
+    <text x="530" y="335">Ibeju-Lekki</text>
+  </g>
+  <text x="400" y="410" fill="#CBD5E1" font-family="sans-serif" font-size="16" text-anchor="middle">Lagos Tech &amp; Builders Hub • 16 Active Community Hubs</text>
+</svg>

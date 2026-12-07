@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hub-01",
+    "name": "Yaba Frontend Builders Meetup",
+    "category": "Meetup",
+    "neighborhood": "Yaba",
+    "schedule": "Last Saturday • 10:00 AM",
+    "cost": "Free",
+    "summary": "Hands-on HTML, CSS, and JavaScript code reviews and live UI builds for student and junior developers in Yaba."
+  },
+  {
+    "id": "hub-02",
+    "name": "Lekki Phase 1 Co-Work & Code Lab",
+    "category": "Workspace",
+    "neighborhood": "Lekki",
+    "schedule": "Mon–Sat • 8:30 AM – 7:00 PM",
+    "cost": "₦3,500 / day",
+    "summary": "Quiet desks, backup power, and fiber internet tailored for remote software engineers and solo founders."
+  },
+  {
+    "id": "hub-03",
+    "name": "Lagos Accessibility & Web Standards Workshop",
+    "category": "Workshop",
+    "neighborhood": "Victoria Island",
+    "schedule": "Second Thursday • 2:00 PM",
+    "cost": "Free",
+    "summary": "Practical session covering semantic HTML, ARIA patterns, keyboard navigation, and WCAG color contrast audits."
+  },
+  {
+    "id": "hub-04",
+    "name": "Ikeja API & Backend Architecture Sprint",
+    "category": "Workshop",
+    "neighborhood": "Ikeja",
+    "schedule": "First Saturday • 11:00 AM",
+    "cost": "₦2,000",
+    "summary": "Collaborative session designing REST and JSON APIs, testing edge cases, and documenting endpoints."
+  },
+  {
+    "id": "hub-05",
+    "name": "Ibeju-Lekki Youth Tech & Study Circle",
+    "category": "Study Group",
+    "neighborhood": "Ibeju-Lekki",
+    "schedule": "Wednesdays • 4:00 PM",
+    "cost": "Free",
+    "summary": "Peer accountability group working through web fundamentals, Git workflows, and weekly mini-projects."
+  },
+  {
+    "id": "hub-06",
+    "name": "Surulere Product & UI Design Critique",
+    "category": "Meetup",
+    "neighborhood": "Surulere",
+    "schedule": "Third Friday • 3:00 PM",
+    "cost": "Free",
+    "summary": "Constructive portfolio and layout feedback focusing on typography, spacing, and mobile responsiveness."
+  },
+  {
+    "id": "hub-07",
+    "name": "Civic & Fintech Open Hackathon Lagos",
+    "category": "Hackathon",
+    "neighborhood": "Yaba",
+    "schedule": "Dec 12–13 • 9:00 AM",
+    "cost": "Free (Registration Required)",
+    "summary": "Two-day team build solving real community service and small-business bookkeeping challenges."
+  },
+  {
+    "id": "hub-08",
+    "name": "Island Founders & Builders Breakfast",
+    "category": "Meetup",
+    "neighborhood": "Victoria Island",
+    "schedule": "First Tuesday • 8:00 AM",
+    "cost": "₦5,000",
+    "summary": "Early-morning networking for early-stage builders sharing product launches, user feedback, and lessons learned."
+  },
+  {
+    "id": "hub-09",
+    "name": "Yaba Open-Source & Git Clinic",
+    "category": "Study Group",
+    "neighborhood": "Yaba",
+    "schedule": "Second Saturday • 1:00 PM",
+    "cost": "Free",
+    "summary": "Guided walkthroughs on branching, pull requests, resolving merge conflicts, and contributing to beginner repos."
+  },
+  {
+    "id": "hub-010",
+    "name": "Lekki Deep Work Makers Lounge",
+    "category": "Workspace",
+    "neighborhood": "Lekki",
+    "schedule": "Mon–Fri • 9:00 AM – 6:00 PM",
+    "cost": "₦4,000 / day",
+    "summary": "Focused sprint blocks with 45-minute coding intervals, meeting pods, and peer demo hours on Fridays."
+  },
+  {
+    "id": "hub-011",
+    "name": "Performance & Lighthouse Tuning Lab",
+    "category": "Workshop",
+    "neighborhood": "Yaba",
+    "schedule": "Fourth Wednesday • 3:30 PM",
+    "cost": "Free",
+    "summary": "Live profiling using Chrome DevTools Lighthouse and Network panels to trim bundle weight and image size."
+  },
+  {
+    "id": "hub-012",
+    "name": "Lagos Women & Non-Binary in Tech Circle",
+    "category": "Study Group",
+    "neighborhood": "Victoria Island",
+    "schedule": "Last Sunday • 2:00 PM",
+    "cost": "Free",
+    "summary": "Supportive mentorship, interview prep, and project showcases for underrepresented builders in Lagos."
+  },
+  {
+    "id": "hub-013",
+    "name": "Mainland JavaScript & DOM Jam",
+    "category": "Hackathon",
+    "neighborhood": "Ikeja",
+    "schedule": "Jan 17 • 10:00 AM",
+    "cost": "Free",
+    "summary": "Single-day build challenge creating interactive browser tools using Fetch, JSON, and Local Storage."
+  },
+  {
+    "id": "hub-014",
+    "name": "Creative Technologists & Web Audio Night",
+    "category": "Meetup",
+    "neighborhood": "Surulere",
+    "schedule": "Second Friday • 5:00 PM",
+    "cost": "₦1,500",
+    "summary": "Show-and-tell of experimental Canvas animations, CSS art, and interactive browser media projects."
+  },
+  {
+    "id": "hub-015",
+    "name": "Coastal Builders Weekend Study Hub",
+    "category": "Workspace",
+    "neighborhood": "Ibeju-Lekki",
+    "schedule": "Saturdays • 9:30 AM – 4:30 PM",
+    "cost": "₦2,000 / day",
+    "summary": "Weekend study space along the corridor for students completing coursework, portfolios, and capstone builds."
+  },
+  {
+    "id": "hub-016",
+    "name": "Technical Writing & Documentation Lab",
+    "category": "Workshop",
+    "neighborhood": "Lekki",
+    "schedule": "Third Thursday • 1:00 PM",
+    "cost": "Free",
+    "summary": "Learn how to write clear READMEs, architecture notes, and technical blog posts that explain your code."
+  }
+]
