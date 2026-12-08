@@ -1,0 +1,30 @@
+@media (min-width: 768px) {
+    header {
+        flex-wrap: nowrap;
+        padding: 0.85rem 2rem;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    nav {
+        display: block;
+        width: auto;
+        margin-top: 0;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 0.75rem;
+    }
+
+    .top-sections {
+        grid-template-columns: 2fr 1fr;
+        align-items: stretch;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

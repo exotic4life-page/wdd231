@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WDD 231 Course Home Page - Agbo Chidiebere</title>
+    <meta name="description" content="WDD 231 Web Frontend Development I course home page for Agbo Chidiebere featuring coursework, certificate progress, and projects.">
+    <meta name="author" content="Agbo Chidiebere">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/course.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="images/logo.svg" alt="Agbo Chidiebere Site Logo" width="40" height="40">
+            <span>Agbo Chidiebere</span>
+        </div>
+        <button type="button" id="menu-button" aria-label="Toggle Navigation Menu" aria-expanded="false">&#9776;</button>
+        <nav id="primary-nav" aria-label="Primary Navigation">
+            <ul>
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="chamber/index.html">Chamber</a></li>
+                <li><a href="finalproject/index.html">Final</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Home</h1>
+
+        <div class="top-sections">
+            <section class="card about-card">
+                <h2>About Me</h2>
+                <p>Hello! My name is Agbo Chidiebere, and I live in Lagos, Nigeria. I am studying Web and Computer Programming at BYU-Pathway Worldwide and building responsive, accessible websites with HTML, CSS, and JavaScript.</p>
+                <p>Outside of coding, I enjoy exploring local tech communities, designing clean user interfaces, and working on practical web applications.</p>
+            </section>
+
+            <section class="card location-card">
+                <h2>Lagos, Nigeria</h2>
+                <figure>
+                    <img src="chamber/images/lekki-conservation-centre.webp" alt="Lekki Conservation Centre canopy walkway in Lagos, Nigeria" width="300" height="200">
+                    <figcaption>Lekki Peninsula, Lagos, Nigeria</figcaption>
+                </figure>
+            </section>
+        </div>
+
+        <section class="card courses-card">
+            <h2>Web and Computer Programming Certificate</h2>
+            <div class="filter-buttons" role="group" aria-label="Filter courses by subject">
+                <button type="button" class="filter-btn active" data-filter="ALL">All</button>
+                <button type="button" class="filter-btn" data-filter="CSE">CSE</button>
+                <button type="button" class="filter-btn" data-filter="WDD">WDD</button>
+            </div>
+            <div id="course-list" class="course-grid"></div>
+            <p class="credit-summary">The total credits for courses listed above is <strong id="total-credits">0</strong></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/exotic4life-page/wdd231" target="_blank" rel="noopener noreferrer">
+                <img src="images/github.svg" alt="GitHub profile" width="28" height="28">
+            </a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/linkedin.svg" alt="LinkedIn profile" width="28" height="28">
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/x.svg" alt="X profile" width="28" height="28">
+            </a>
+        </div>
+        <p>&copy; <span id="currentyear"></span> | Agbo Chidiebere | Lagos, Nigeria</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
