@@ -85,13 +85,14 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 function renderCourses(courseArray) {
     if (!courseListContainer) return;
 
-    courseListContainer.innerHTML = courseArray
-        .map((course) => {
-            const statusClass = course.completed ? "course-item completed" : "course-item";
-            const statusLabel = course.completed ? "&#10003; " : "";
-            return `<div class="${statusClass}">${statusLabel}${course.subject} ${course.number}</div>`;
-        })
-        .join("");
+    courseListContainer.innerHTML = "";
+
+    courseArray.forEach((course) => {
+        const card = document.createElement("div");
+        card.className = course.completed ? "course-item completed" : "course-item";
+        card.textContent = `${course.completed ? "✓ " : ""}${course.subject} ${course.number}`;
+        courseListContainer.appendChild(card);
+    });
 
     if (totalCreditsElement) {
         const totalCredits = courseArray.reduce((sum, course) => sum + course.credits, 0);
